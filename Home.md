@@ -14,3 +14,4 @@ Welcome to the PetManageApp wiki!
   - 기본상식정보(툴팁)
 
 # UI 초안
+![](https://github.com/zozond/PetManageApp/blob/master/image/2021-06-11.jpg)
